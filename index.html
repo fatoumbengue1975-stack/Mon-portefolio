@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portefolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* premiére partie */
+        body {
+            width:1200px;
+            margin: 0 auto;
+            background-color: white;
+           
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            margin: 0 auto;
+            top: 0;
+            left: 0;
+            padding: 0;
+            background-color: #1C1151;
+             
+        }
+
+        .entete {
+            height: 60px;
+            display: flex;                                                                                                                                                                                                                  
+            justify-content: space-between;
+            width: 1200px;
+        }
+
+        .initial {
+            height: 40px;
+            width: 50px;
+            margin-left: 100px;
+        }
+
+        .initial1 {
+            text-align: center;
+            margin: auto;
+            margin-top: 16px;
+            color: white;
+        }
+
+        .navigateur {
+            height: 50px;
+            width: 50%;
+        }
+
+        .navi {
+            display: flex;
+            justify-content: space-between;
+            font-size: 20px;
+            list-style: none;
+            margin-left: 50px;
+            color: white;
+        }
+
+        /* deuxiéme parti */
+        .partie2 {
+            height: 480px;
+            margin-top: 170px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .image {
+            height: 580px;
+            border: 2px solid #1C1151;
+            width: 35%;
+            border-radius: 8px 8px 450px 450px;
+            background-image: url(moib.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-left: 35px;
+            box-shadow: -2px 8px 14px 5px #161251;
+        }
+
+        .texte {
+            height: 500px;
+            width: 50%;
+            margin-right: 15px;
+
+        }
+
+        .tfa {
+            font-size: 50px;
+            color: #1C1151;
+        }
+
+        .tfo {
+            font-size: 20px;
+            color: #1C1151;
+        }
+
+        .pg {
+            font-size: 22px;
+            color: #1C1151;
+
+        }
+
+        .bouton {
+            background-color: #1C1151;
+            color: white;
+            height: 30px;
+            border-radius: 10px;
+            font-size: 15px;
+            border: none;
+        }
+
+        /* troisieme parti */
+        .parti3 {
+            height: 350px;
+            margin-top: 180px;
+            border-radius: 8px 8px 120px 120px;
+            background-color: #1C1151;
+        }
+
+        .textP3 {
+            height: 40px;
+            width: 12%;
+            margin-left: 45%;
+            
+           
+        }
+
+        .textP4 {
+            color: white;
+          margin: auto;
+          margin-top: 100px;
+        }
+
+        .recA {
+            height: 180px;
+            width: 80%;
+            margin-top: 70px;
+            margin-left: 100px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .rec1 {
+            height: 180px;
+            width: 30%;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .rec2 {
+            height: 180px;
+            width: 30%;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .rec3 {
+            height: 180px;
+            width: 30%;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .cercle1 {
+            height: 50px;
+            width: 50px;
+            border-radius: 15px;
+            border: 1px solid #1C1151;
+            margin-top: 20px;
+            margin-left: 42%;
+            background-image: url(code.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 1px 5px 25px 2px #161251;
+        }
+
+        .cercle2 {
+            height: 50px;
+            width: 50px;
+            border-radius: 15px;
+            border: 1px solid #1C1151;
+            margin-top: 20px;
+            margin-left: 42%;
+            background-image: url(Figma__The_Collaborative_Interface_Design_Tool-removebg-preview.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 1px 5px 25px 2px #161251;
+
+        }
+
+        .cercle3 {
+            height: 50px;
+            width: 50px;
+            border-radius: 15px;
+            border: 1px solid #1C1151;
+            margin-top: 20px;
+            margin-left: 42%;
+            background-image: url(des-medias-sociaux.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 1px 5px 25px 2px #161251;
+        }
+
+        .textcer1 {
+            font-size: 22px;
+            color: #1C1151;
+            margin-left: 35px;
+        }
+
+        .textcer2 {
+            font-size: 22px;
+            color: #1C1151;
+            margin-left: 50px;
+        }
+
+        .textcer3 {
+            font-size: 22px;
+            color: #1C1151;
+            margin-left: 47px;
+        }
+
+        .textcer {
+            color: #1C1151;
+            margin-left: 25px;
+        }
+
+        /* Quatriéme partie */
+
+        .adja {
+            height: 50px;
+            margin-top: 80px;
+        }
+
+        .adja1 {
+            align-items: center;
+            text-align: center;
+            color: #1C1151;
+            font-size: 20px;
+        }
+
+        .adja2 {
+            align-items: center;
+            text-align: center;
+            color: #1C1151;
+            font-size: 21px;
+        }
+
+        .wal {
+            height: 50px;
+            width: 35%;
+            margin: auto;
+        }
+
+        .wal1 {
+            color: #1C1151;
+        }
+        .list{
+            display: flex;
+            justify-content: space-between;
+            list-style: none;
+        }
+        .liste{
+            color: #1C1151;
+            font-size: 18px;
+        }
+        .liste1{
+            color: #1C1151;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .ligne{
+            width: 40px;
+            border: 3px solid #1C1151;
+            margin-left: 30px;
+        }
+        .recimage{
+            height: 400px;
+            margin-top: 120px;
+            display: flex;
+            justify-content: space-between;
+           
+        }
+        .recimage1{
+            height: 400px;
+            width: 43%;
+        }
+        .sohou1{
+            height: 190px;
+            border-radius: 20px;
+            background-image: url(avion.jpg);
+            background-size: cover;
+            background-position: top;
+            background-repeat: no-repeat;
+            box-shadow: 1px 5px 25px 2px #161251;
+        }
+        .sohou2{
+            height: 190px;
+            border-radius: 20px;
+            margin-top: 15px;
+            background-image: url(Grindhouse\ Cafe\ -\ Tim_UIUX\ designs.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            box-shadow: 1px 5px 25px 2px #161251;
+        }
+        .recimage2{
+            height: 400px;
+            width: 55%;
+            border-radius: 20px;
+            background-image: url(Home\ Property\ Website.jpg);
+            background-size: cover;
+            background-position: top;
+            background-repeat: no-repeat;
+            box-shadow: 1px 5px 25px 2px #161251;
+        }
+
+        /* Cinquiéme parti */
+        .rec5{
+            height: 350px;
+            margin-top: 90px;
+            border-radius:  8px 8px 120px 120px ;
+            background-color: #1C1151; 
+        }
+        .ka{
+            height: 40px;
+            width: 10%;
+            border: 2px solid #1C1151;
+            margin: auto;
+            
+        }
+        .ko{
+            color: hsl(250, 100%, 89%);
+            font-size: 20px;
+        }
+        .dou{
+            height: 60px;
+            margin-top: 20px;
+            width: 80%;
+            margin-left: 10%;
+            display: flex;
+            justify-content: space-around;
+        }
+        .dou1{
+            height: 60px;
+            width: 15%;
+        }
+        .dou2{
+            height: 60px;
+            width: 15%;
+        }
+        .dou3{
+            height: 60px;
+            width: 15%;
+        }
+        .dou4{
+            height: 60px;
+            width: 15%;
+        }
+        .num1{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 25%;
+        }
+        .num2{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 33%;
+        }
+        .num3{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 30%;
+        }
+        .num4{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 28%;
+        }
+        .num5{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 30%;
+        }
+        .num6{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 28%;
+        }
+        .num7{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 30%;
+        }
+        .num8{
+            color: hsl(250, 100%, 89%);
+            margin: auto;
+            margin-left: 33%;
+        }
+        .lign{
+            width: 80%;
+            border: 1px solid hsl(250, 100%, 89%);
+            margin: auto;
+            margin-top: 40px;
+        }
+        .contact{
+            color: hsl(250, 100%, 89%) ;
+            margin-left: 46%;
+            font-weight: bold;
+        }
+        .cont{
+            display: flex;
+            justify-content: space-around;
+            list-style: none;
+            margin-left: 150px;
+            margin-right: 150px;
+        }
+        .mail{
+            color: hsl(250, 100%, 89%);
+            font-size: 14px;
+        }
+       
+        .conta{
+            list-style: none;
+            font-size: px;
+            margin-left: 380px;
+            margin-right: 400px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .fin{
+            color: hsl(250, 100%, 89%);
+            margin-top: 55px;
+            margin-left: 35%;
+            color: rgba(255, 0, 0, O,3)
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!-- premiére partie -->
+    <header>
+        <section class="entete">
+            <div class="initial">
+                <h2 class="initial1">FM</h2>
+            </div>
+            <div class="navigateur">
+                <nav>
+                    <ul class="navi">
+                        <li>Home</li>
+                        <li>portefolio</li>
+                        <li>Blog</li>
+                        <li>Contact</li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+    </header>
+
+    <!-- deuxieme partie -->
+    <section class="partie2">
+        <div class="image"></div>
+        <div class="texte">
+            <h1 class="tfa">FATOU <br>MBENGUE <br> </h1>
+            <h2 class="tfo">DEVELOPPEUSE FULL STACK <BR></BR> UI/UX DESIGN</h2>
+            <p class="pg">Une personne simple et curieuse, passionnée par la compréhension et la construction de
+                solutions innovantes. j'ai occupé différents postes et acquis des compétences techniques et humaines
+                solides. <br> <br>Instagram / Linkdin <br>
+                Portable / Facebook</p>
+            <button class="bouton">Contacter moi</button>
+        </div>
+    </section>
+
+    <!-- troisiéme parti -->
+    <section class="parti3">
+        <div class="textP3">
+            <h3 class="textP4">Mes services</h3>
+        </div>
+        <div class="recA">
+            <div class="rec1">
+                <div class="cercle1"></div>
+                <p class="textcer"><strong class="textcer1">Développement Web</strong> <br> Un professionnel polyvalent
+                    capable de <br> créer des applications web complètes.</p>
+            </div>
+            <div class="rec2">
+                <div class="cercle2"></div>
+                <p class="textcer"><strong class="textcer2">UI/UX Design</strong> <br>Des interfaces numériques
+                    esthétiques pour optimiser l'interaction homme-machine.</p>
+            </div>
+            <div class="rec3">
+                <div class="cercle3"></div>
+                <p class="textcer"><strong class="textcer3">Marketing Digital</strong> <br>Promouvoir des produits,
+                    ligne en utilisant des outils numériques pour attirer les clients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- quatriéme parti -->
+    <section>
+        <div class="adja">
+            <p class="adja1">Portefolio <br><strong class="adja2">Ma collection de chefs-d'oeuvre</strong></p>
+        </div>
+        <div class="wal">
+            <p class="wal1">Au fil de mes années d'expérience dans le domaine de l'informatique, passionnée par la
+                compréhension et la construction de
+                solutions innovantes. j'ai occupé différents postes et acquis des compétences .</p>
+                <ul class="list">
+                   <li class="liste1">All</li>
+                   <li class="liste">UI/UX</li>
+                   <li class="liste">Développement Web</li>
+                   <li class="liste">Marketing</li>
+                </ul>
+                <div class="ligne"></div>
+        </div>
+
+        <div class="recimage">
+           <div class="recimage1">
+               <div class="sohou1"></div>
+               <div class="sohou2"></div>
+           </div>
+           <div class="recimage2"></div>
+        </div>
+    </section>
+    <!-- Cinquiéme partie -->
+     <section class="rec5">
+        <div class="ka">
+            <p class="ko">Expérience</p>
+        </div>
+        <div class="dou">
+            <div class="dou1">
+                <h1 class="num1">200+ <br></h1>
+                <p class="num2"> Projet</p>
+            </div>
+            <div class="dou2">
+                <h1 class="num3">180+ <br></h1>
+                <p class="num4"> Site Web</p>
+            </div>
+            <div class="dou3">
+                <h1 class="num5">80+ <br></h1>
+                <p class="num6"> Maquette</p>
+            </div>
+            <div class="dou4">
+                <h1 class="num7">853+ <br></h1>
+                <p class="num8"> Publisité</p>
+            </div> 
+        </div>
+        <div class="lign"></div>
+        <p class="contact">Contact</p>
+        <div>
+            <ul class="cont">
+                <li class="mail"><i class="fa-regular fa-envelope"></i> E-mail:fatoumbengue1975@gmail.com</li>
+                <li class="mail"><i class="fa-solid fa-phone" style="color: rgb(255, 255, 255);"></i> Numéro: 77 532 90 35 / 78 144 60 16</li>
+                <li class="mail"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i> Adress: Dakar, Guédiawaye Arret Dial Mbaye</li>
+            </ul>
+        </div>
+         <ul class="conta">
+            <li class="mail"><i class="fa-brands fa-facebook" style="color: hsl(250, 100%, 89%);"></i></li>
+            <li class="mail"><i class="fa-brands fa-instagram" style="color: hsl(250, 100%, 89%);"></i></li>
+            <li class="mail"><i class="fa-brands fa-linkedin" style="color: hsl(250, 100%, 89%);"></i></li>
+            <li class="mail"><i class="fa-brands fa-tiktok" style="color: hsl(250, 100%, 89%);"></i></li>
+            <li class="mail"><i class="fa-brands fa-youtube" style="color: hsl(250, 100%, 89%);"></i></li>
+         </ul>
+         <p class="fin">Copyright @ 2026 Fatou Mbengue / Tous Droits Réservés.</p>
+     </section>
+</body>
+</html>
